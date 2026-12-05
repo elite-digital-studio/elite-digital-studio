@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Kelsy 👋
 
-<!--
-**elite-digital-studio/elite-digital-studio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm the founder of **[Elite Digital Studio](https://elitedigitalstudio.ca)**, an independent web design studio in Edmonton, Alberta.
 
-Here are some ideas to get you started:
+I design and build polished, mobile-friendly websites for small and service-based businesses: salons, trades, cleaners, consultants and local shops.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I build
+- Custom websites and full redesigns
+- Online booking and appointment scheduling
+- Gift card, package and product shops
+- AI chat assistants and missed-call text-back for service businesses
+
+### How I work
+- A clear quote and timeline before anything starts
+- A design preview first, so you approve the look before I build
+- You own your site, domain and content when the project is done
+
+### Recent builds
+- **MissZero**: an AI receptionist that texts back missed calls and handles customer intake for service businesses
+- **Concept sites** for a salon, a construction company and a cleaning company
+
+📍 Edmonton, Alberta · 🌐 [elitedigitalstudio.ca](https://elitedigitalstudio.ca)
